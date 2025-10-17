@@ -1,0 +1,1230 @@
+{
+    "content": "Found 27 flights matching your criteria under your preferred airline(s) ✈️",
+    "flight_data": [
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 07:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 09:15"
+                    },
+                    "duration": 135,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2429",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 135,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME1qa2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQyOSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 09:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 11:25"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2963",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU5qTWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk2MyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 09:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 11:55"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2927",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU1qY2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjkyNyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 02:15"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 04:40"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2421",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ],
+                    "overnight": true
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME1qRWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQyMSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 05:55"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 08:20"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2975",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU56VWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk3NSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 08:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 10:20"
+                    },
+                    "duration": 140,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2435",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 140,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME16VWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQzNSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 08:15"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 10:40"
+                    },
+                    "duration": 145,
+                    "airplane": "Boeing 777",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 887",
+                    "legroom": "33 in",
+                    "extensions": [
+                        "Above average legroom (33 in)",
+                        "In-seat power & USB outlets",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 118 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 119000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 18
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1ZCU1RnNE54b0tDS1F0RUFBYUEwbE9VamdjY01JeiIsW1siREVMIiwiMjAyNS0xMC0yMSIsIkJPTSIsbnVsbCwiQUkiLCI4ODciXV1d"
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 08:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 10:50"
+                    },
+                    "duration": 140,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2678",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 140,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJMk56Z2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjY3OCJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 10:15"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 12:35"
+                    },
+                    "duration": 140,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2995",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 140,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU9UVWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk5NSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 10:55"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 13:20"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2425",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME1qVWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQyNSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 13:15"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 15:30"
+                    },
+                    "duration": 135,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2951",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 135,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU5URWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk1MSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 14:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Devi Ahilyabai Holkar International Airport, Indore",
+                        "id": "IDR",
+                        "time": "2025-10-21 16:05"
+                    },
+                    "duration": 95,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2592",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat power & USB outlets",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 64 kg"
+                    ]
+                },
+                {
+                    "departure_airport": {
+                        "name": "Devi Ahilyabai Holkar International Airport, Indore",
+                        "id": "IDR",
+                        "time": "2025-10-21 16:40"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 18:15"
+                    },
+                    "duration": 95,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2592",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat power & USB outlets",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 57 kg"
+                    ]
+                }
+            ],
+            "layovers": [
+                {
+                    "duration": 35,
+                    "name": "Devi Ahilyabai Holkar International Airport, Indore",
+                    "id": "IDR"
+                }
+            ],
+            "total_duration": 225,
+            "carbon_emissions": {
+                "this_flight": 121000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 20
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZzFCU1RJMU9USjhRVWt5TlRreUdnb0lwQzBRQUJvRFNVNVNPQnh3d2pNPSIsW1siREVMIiwiMjAyNS0xMC0yMSIsIklEUiIsbnVsbCwiQUkiLCIyNTkyIl0sWyJJRFIiLCIyMDI1LTEwLTIxIiwiQk9NIixudWxsLCJBSSIsIjI1OTIiXV1d"
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 14:55"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 17:20"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2420",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME1qQWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQyMCJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 16:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 19:00"
+                    },
+                    "duration": 150,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2941",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 150,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU5ERWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk0MSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 20:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 22:25"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A321",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2805",
+                    "legroom": "29 in",
+                    "extensions": [
+                        "Below average legroom (29 in)",
+                        "Free Wi-Fi",
+                        "In-seat power & USB outlets",
+                        "On-demand video",
+                        "Carbon emissions estimate: 128 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 128000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 27
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNE1EVWFDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjgwNSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 20:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 23:05"
+                    },
+                    "duration": 155,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2957",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 155,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU5UY2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk1NyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 22:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 00:15"
+                    },
+                    "duration": 135,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2999",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ],
+                    "often_delayed_by_over_30_min": true
+                }
+            ],
+            "total_duration": 135,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU9Ua2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk5OSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 22:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 00:55"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2437",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME16Y2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQzNyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 23:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 01:25"
+                    },
+                    "duration": 145,
+                    "airplane": "Boeing 787",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2439",
+                    "legroom": "33 in",
+                    "extensions": [
+                        "Above average legroom (33 in)",
+                        "In-seat power & USB outlets",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 103 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 103000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 2
+            },
+            "price": 5796,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME16a2FDZ2lrTFJBQUdnTkpUbEk0SEhEQ013PT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQzOSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 07:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 09:35"
+                    },
+                    "duration": 125,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2943",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 125,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5896,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU5ETWFDZ2lJTGhBQUdnTkpUbEk0SEhDME5BPT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk0MyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 19:30"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 22:00"
+                    },
+                    "duration": 150,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2985",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 150,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 5896,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU9EVWFDZ2lJTGhBQUdnTkpUbEk0SEhDME5BPT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk4NSJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 19:00"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 21:30"
+                    },
+                    "duration": 150,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2977",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 150,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 6053,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJNU56Y2FDZ2lsTHhBQUdnTkpUbEk0SEhEbU5RPT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjk3NyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 21:15"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-21 23:40"
+                    },
+                    "duration": 145,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2433",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 101 kg"
+                    ]
+                }
+            ],
+            "total_duration": 145,
+            "carbon_emissions": {
+                "this_flight": 101000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 0
+            },
+            "price": 6053,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ1pCU1RJME16TWFDZ2lsTHhBQUdnTkpUbEk0SEhEbU5RPT0iLFtbIkRFTCIsIjIwMjUtMTAtMjEiLCJCT00iLG51bGwsIkFJIiwiMjQzMyJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 04:45"
+                    },
+                    "arrival_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-21 06:35"
+                    },
+                    "duration": 110,
+                    "airplane": "Airbus A321",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 817",
+                    "legroom": "31 in",
+                    "extensions": [
+                        "Average legroom (31 in)",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 99 kg"
+                    ],
+                    "overnight": true
+                },
+                {
+                    "departure_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-22 04:40"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 06:20"
+                    },
+                    "duration": 100,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2918",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 58 kg"
+                    ],
+                    "overnight": true
+                }
+            ],
+            "layovers": [
+                {
+                    "duration": 1325,
+                    "name": "Sardar Vallabhbhai Patel International Airport",
+                    "id": "AMD",
+                    "overnight": true
+                }
+            ],
+            "total_duration": 1535,
+            "carbon_emissions": {
+                "this_flight": 158000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 56
+            },
+            "price": 6825,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ3hCU1RneE4zeEJTVEk1TVRnYUNnaXBOUkFBR2dOSlRsSTRISERWUEE9PSIsW1siREVMIiwiMjAyNS0xMC0yMSIsIkFNRCIsbnVsbCwiQUkiLCI4MTciXSxbIkFNRCIsIjIwMjUtMTAtMjIiLCJCT00iLG51bGwsIkFJIiwiMjkxOCJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 06:20"
+                    },
+                    "arrival_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-21 08:00"
+                    },
+                    "duration": 100,
+                    "airplane": "Airbus A321",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2959",
+                    "legroom": "29 in",
+                    "extensions": [
+                        "Below average legroom (29 in)",
+                        "Free Wi-Fi",
+                        "In-seat power & USB outlets",
+                        "On-demand video",
+                        "Carbon emissions estimate: 95 kg"
+                    ]
+                },
+                {
+                    "departure_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-22 04:40"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 06:20"
+                    },
+                    "duration": 100,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2918",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 58 kg"
+                    ],
+                    "overnight": true
+                }
+            ],
+            "layovers": [
+                {
+                    "duration": 1240,
+                    "name": "Sardar Vallabhbhai Patel International Airport",
+                    "id": "AMD",
+                    "overnight": true
+                }
+            ],
+            "total_duration": 1440,
+            "carbon_emissions": {
+                "this_flight": 155000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 53
+            },
+            "price": 6825,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZzFCU1RJNU5UbDhRVWt5T1RFNEdnb0lxVFVRQUJvRFNVNVNPQnh3MVR3PSIsW1siREVMIiwiMjAyNS0xMC0yMSIsIkFNRCIsbnVsbCwiQUkiLCIyOTU5Il0sWyJBTUQiLCIyMDI1LTEwLTIyIiwiQk9NIixudWxsLCJBSSIsIjI5MTgiXV1d"
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 09:55"
+                    },
+                    "arrival_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-21 11:30"
+                    },
+                    "duration": 95,
+                    "airplane": "Boeing 787",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 423",
+                    "legroom": "33 in",
+                    "extensions": [
+                        "Above average legroom (33 in)",
+                        "In-seat power & USB outlets",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 84 kg"
+                    ]
+                },
+                {
+                    "departure_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-22 04:40"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 06:20"
+                    },
+                    "duration": 100,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2918",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 58 kg"
+                    ],
+                    "overnight": true
+                }
+            ],
+            "layovers": [
+                {
+                    "duration": 1030,
+                    "name": "Sardar Vallabhbhai Patel International Airport",
+                    "id": "AMD",
+                    "overnight": true
+                }
+            ],
+            "total_duration": 1225,
+            "carbon_emissions": {
+                "this_flight": 144000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 43
+            },
+            "price": 6825,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZ3hCU1RReU0zeEJTVEk1TVRnYUNnaXBOUkFBR2dOSlRsSTRISERWUEE9PSIsW1siREVMIiwiMjAyNS0xMC0yMSIsIkFNRCIsbnVsbCwiQUkiLCI0MjMiXSxbIkFNRCIsIjIwMjUtMTAtMjIiLCJCT00iLG51bGwsIkFJIiwiMjkxOCJdXV0="
+        },
+        {
+            "flights": [
+                {
+                    "departure_airport": {
+                        "name": "Indira Gandhi International Airport",
+                        "id": "DEL",
+                        "time": "2025-10-21 11:20"
+                    },
+                    "arrival_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-21 13:05"
+                    },
+                    "duration": 105,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2715",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 75 kg"
+                    ]
+                },
+                {
+                    "departure_airport": {
+                        "name": "Sardar Vallabhbhai Patel International Airport",
+                        "id": "AMD",
+                        "time": "2025-10-22 04:40"
+                    },
+                    "arrival_airport": {
+                        "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                        "id": "BOM",
+                        "time": "2025-10-22 06:20"
+                    },
+                    "duration": 100,
+                    "airplane": "Airbus A320neo",
+                    "airline": "Air India",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+                    "travel_class": "Economy",
+                    "flight_number": "AI 2918",
+                    "legroom": "28 in",
+                    "extensions": [
+                        "Below average legroom (28 in)",
+                        "In-seat USB outlet",
+                        "Stream media to your device",
+                        "Carbon emissions estimate: 58 kg"
+                    ],
+                    "overnight": true
+                }
+            ],
+            "layovers": [
+                {
+                    "duration": 935,
+                    "name": "Sardar Vallabhbhai Patel International Airport",
+                    "id": "AMD",
+                    "overnight": true
+                }
+            ],
+            "total_duration": 1140,
+            "carbon_emissions": {
+                "this_flight": 134000,
+                "typical_for_this_route": 101000,
+                "difference_percent": 33
+            },
+            "price": 6893,
+            "type": "One way",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+            "booking_token": "WyJDalJJWTBSUWRrZ3paemRzYVhOQlEwZEljbEZDUnkwdExTMHRMUzB0TFhscFltbDNPRUZCUVVGQlIycDNNVzl2VDFoTlREWkJFZzFCU1RJM01UVjhRVWt5T1RFNEdnb0k3VFVRQUJvRFNVNVNPQnh3b2owPSIsW1siREVMIiwiMjAyNS0xMC0yMSIsIkFNRCIsbnVsbCwiQUkiLCIyNzE1Il0sWyJBTUQiLCIyMDI1LTEwLTIyIiwiQk9NIixudWxsLCJBSSIsIjI5MTgiXV1d"
+        }
+    ]
+}
